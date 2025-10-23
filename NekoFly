@@ -1,0 +1,181 @@
+local Library = loadstring(game:HttpGet("https://raw.githubusercontent.com/xHeptc/Kavo-UI-Library/main/source.lua"))()
+
+local Window = Library.CreateLib("NekoFly", "DarkTheme")
+
+local Tab = Window:NewTab("NekoFly alpha test")
+
+local Section = Tab:NewSection("Ability")
+
+
+Section:NewToggle("antigravity", "ToggleInfo", function(state)
+    if state then
+        print("Toggle On")
+    else
+        print("Toggle Off")
+         game:GetService"Players".LocalPlayer.Character:FindFirstChildOfClass'Humanoid':ChangeState("Jumping")
+    end
+end)
+
+Section:NewSlider("Jump power", "SliderInfo", 500, 0, function(s) -- 500 (MaxValue) | 0 (MinValue)
+    game.Players.LocalPlayer.Character.Humanoid.JumpPower = s
+end)
+
+
+Section:NewSlider("Walk speed", "SliderInfo", 500, 0, function(s) -- 500 (MaxValue) | 0 (MinValue)
+    game.Players.LocalPlayer.Character.Humanoid.WalkSpeed = s
+end)
+
+
+local Tab = Window:NewTab("Teleport")
+
+local Section = Tab:NewSection("Island")
+
+Section:NewButton("Dermaga", "ButtonInfo", function()
+    print("Clicked")
+     game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(292.9714660644531,133.6159515380894,213.6168212890625)
+end)
+
+Section:NewButton("Podium4", "ButtonInfo", function()
+    print("Clicked")
+     game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(-4333.00537109375,-11182.640625,3196.408447265625)
+end)
+
+Section:NewButton("Enchant Altar", "ButtonInfo", function()
+    print("Clicked")
+     game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(1310.7332763671875,-805.292236328125,-103.46882629394531)
+end)
+
+Section:NewButton("Wilson", "ButtonInfo", function()
+    print("Clicked")
+     game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(2938.805908203125,280.7837829589844,2567.1337890625)
+end)
+
+Section:NewButton("Chess Puzzle", "ButtonInfo", function()
+    print("Clicked")
+     game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(-4312.79052734375,-11167.50390625,4102.43359375)
+end)
+
+Section:NewButton("Ancient", "ButtonInfo", function()
+    print("Clicked")
+     game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(6056.05322265625,197.22592163085938,278.5668029785156)
+end)
+
+Section:NewButton("Boss Queue", "ButtonInfo", function()
+    print("Clicked")
+     game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(-4350.5029296875,-11186.154296875,7405.9912109375)
+end)
+
+Section:NewButton("Keepers", "ButtonInfo", function()
+    print("Clicked")
+     game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(1296.320068359375,-805.292236328125,-298.93817138671875)
+end)
+
+Section:NewButton("Swamp", "ButtonInfo", function()
+    print("Clicked")
+     game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(2501.48583984375,131.00001525878906,-720.699462890625)
+end)
+
+Section:NewButton("Vertigo", "ButtonInfo", function()
+    print("Clicked")
+     game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(-112.00727844238281,-487.9010925292969,1040.327880859375)
+end)
+
+Section:NewButton("Crystal cove", "ButtonInfo", function()
+    print("Clicked")
+     game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(1361.99267578125,-600.901123046875,2461.327880859375)
+end)
+
+Section:NewButton("Jungle", "ButtonInfo", function()
+    print("Clicked")
+     game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(-2713.29638671875,162.14395141601562,-2058.97998046875)
+end)
+
+Section:NewButton("Arch", "ButtonInfo", function()
+    print("Clicked")
+     game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(998.966796875,131.6849365234375,-1237.1434326171875)
+end)
+
+Section:NewButton("Halloween", "ButtonInfo", function()
+    print("Clicked")
+     game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(-50.22249984741211,148.45098876953125,-11541.845703125)
+end)
+
+Section:NewButton("Cast Away", "ButtonInfo", function()
+    print("Clicked")
+     game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(666.5269775390625,175.6964874267578,-1830.2451171875)
+end)
+
+Section:NewButton("Volcano", "ButtonInfo", function()
+    print("Clicked")
+     game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(-1888.523193359375,168.84756469726562,329.23828125)
+end)
+
+Section:NewButton("Roslit", "ButtonInfo", function()
+    print("Clicked")
+     game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(-1476.511474609375,135.16842651367188,671.685302734375)
+end)
+
+Section:NewButton("Trident", "ButtonInfo", function()
+    print("Clicked")
+     game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(-1479.4898681640625,-223.71063232421875,-2391.39306640625)
+end)
+
+Section:NewButton("Forsaken", "ButtonInfo", function()
+    print("Clicked")
+     game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(-2498.245849609375,138.7148895263672,1624.8551025390625)
+end)
+
+Section:NewButton("Deep", "ButtonInfo", function()
+    print("Clicked")
+     game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(-1510.88671875,-232.69505310058594,-2852.90673828125)
+end)
+
+Section:NewButton("Brine", "ButtonInfo", function()
+    print("Clicked")
+     game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(1794.10595703125,-140.84970092773438,-3302.923583984375)
+end)
+
+Section:NewButton("Deep Shop", "ButtonInfo", function()
+    print("Clicked")
+     game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(-979.1964111328125,-242.91015625,-2699.8720703125)
+end)
+
+Section:NewButton("Depth Mazeend", "ButtonInfo", function()
+    print("Clicked")
+     game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(1683.6326904296875,-891.821044921875,1440.5477294921875)
+end)
+
+Section:NewButton("The Depth Maze Exit", "ButtonInfo", function()
+    print("Clicked")
+     game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(978.142822265625,-681.9111328125,1253.7423095703125)
+end)
+
+Section:NewButton("Merlin", "ButtonInfo", function()
+    print("Clicked")
+     game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(-949.0145874023438,236.53396606445312,-985.9754028320312)
+end)
+
+Section:NewButton("The depths obby", "ButtonInfo", function()
+    print("Clicked")
+     game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(66.99270629882812,-696.881103515625,1230.847900390625)
+end)
+
+Section:NewButton("The depths", "ButtonInfo", function()
+    print("Clicked")
+     game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(568.1527099609375,-696.881103515625,1230.847900390625)
+end)
+
+Section:NewButton("The depths entrance", "ButtonInfo", function()
+    print("Clicked")
+     game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(11.46270751953125,-696.881103515625,1230.847900390625)
+end)
+
+Section:NewButton("Drfin", "ButtonInfo", function()
+    print("Clicked")
+     game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(1170.6141357421875,138.7148895263672,2464.215087890625)
+end)
+
+Section:NewButton("Archive", "ButtonInfo", function()
+    print("Clicked")
+     game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(-3157.53466796875,-752.6821899414062,2214.502197265625)
+end)
